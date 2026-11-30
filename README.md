@@ -5,7 +5,7 @@
 
 <h3 align="left">👨🏻‍💻 Senior Software QA Engineer</h3>
 <p align="left">
-Software Quality Assurance (QA) professional with over 10 years of experience in Information Technology, holding a Bachelor's degree in Information Systems from UNIME (Lauro de Freitas). Specialist in test automation focused on APIs, mobile, and web applications. Recognized for the ability to identify and help resolve critical bugs, optimizing system quality and reliability across various industries.
+Software Quality Assurance (QA) professional with over 13 years of experience in Information Technology, holding a Bachelor's degree in Information Systems from UNIME (Lauro de Freitas). Specialist in test automation focused on APIs, mobile, and web applications. Recognized for the ability to identify and help resolve critical bugs, optimizing system quality and reliability across various industries.
 
 Proactive, organized, and eager to learn new tools and technologies, I actively contribute to project success. My collaborative and results-driven approach ensures high-quality deliveries within challenging deadlines.
 
